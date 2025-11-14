@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Course Enrollment - Mini Project</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Course Enrollment</h1>
+    <form id="enrollForm" autocomplete="off">
+      <div class="row">
+        <label for="studentName">Student Name</label>
+        <input id="studentName" required maxlength="50" placeholder="e.g. Amit Sharma" />
+      </div>
+      <div class="row">
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="e.g. amit@example.com" />
+      </div>
+      <div class="row">
+        <label for="department">Department</label>
+        <select id="department" required>
+          <option value="">-- Select Department --</option>
+          <option>CSE</option>
+          <option>ECE</option>
+          <option>IT</option>
+          <option>ME</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="course">Course</label>
+        <input id="course" required placeholder="e.g. Data Structures" />
+      </div>
+      <div class="actions">
+        <button type="submit">Add Enrollment</button>
+        <button id="clearBtn" type="button" class="muted">Clear All</button>
+      </div>
+    </form>
+
+    <section class="controls">
+      <input id="search" placeholder="Search by student or course..." />
+      <select id="filterDept">
+        <option value="">Filter by department</option>
+        <option>CSE</option><option>ECE</option><option>IT</option><option>ME</option>
+      </select>
+    </section>
+
+    <table id="enrollTable" aria-live="polite">
+      <thead>
+        <tr>
+          <th>#</th><th>Name</th><th>Email</th><th>Department</th><th>Course</th><th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <p class="hint">This is a frontend-only mini project using HTML5, CSS3 and vanilla JavaScript. Data is stored in browser localStorage.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
